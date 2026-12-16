@@ -1,0 +1,6 @@
+*.log
+*.obj
+*.exe
+*.bak
+.vs/
+bin/
